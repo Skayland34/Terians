@@ -1,127 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-	<script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../styles/style.css">
-	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <title>Cursos de Formación para Mascotas</title>
+    <link rel="stylesheet" href="../styles/stylees.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
 </head>
 <body>
-	
-	<video id="bg-video" autoplay muted loop playsinline>
-		<source src="../imagenes/fondo6.mp4" type="video/mp4">
-	</video>
-	<div class="video-overlay"></div>
+    <div class="night"></div>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">PetTraining</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="relative group">
+                <a href="servicios.html">Servicios</a>
+                <div class="absolute left-0 top-full pt-2 hidden group-hover:block z-[1001]">
+                    <div class="bg-slate-800/95 backdrop-blur-lg border border-white/10 rounded-xl shadow-2xl py-2 min-w-[220px] overflow-hidden">
+                        <a href="obediencia.html" class="text p-4 px-4 py-2 text-sm hover:text-slate-100 transition-colors">🐕 Entrenamiento</a>
+                        <a href="estetica.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🦴Cuidado & Estética</a>
+                        <a href="nutricion.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🥩Nutrición</a>
+                        <a href="social.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🌲Socialización</a>
+                        <a href="despertar.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🧘Despertar</a>
+                        <a href="avanzado.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🛡️Protección</a>
+                    </div>
+                </div>
+            </li>
+            <li><a href="formulario.html">Contacto</a></li>
+            <li><a href="login.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">Tocar aca</a></li>
+        </ul>
+    </nav>
 
-    <form action="../php/listoo.php" method="POST">
-	<div class="svgContainer">
-		<div>
-			<svg class="mySVG" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-				<circle cx="100" cy="100" r="100" fill="rgba(240, 251, 255, 0.15)"/>
-				
-				<!-- Cuerpo -->
-				<g class="body">
-					<!-- Torso del perrito -->
-					<rect x="55" y="140" width="90" height="60" rx="20" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
-					<rect x="75" y="145" width="50" height="55" rx="10" fill="#f4d1a6" stroke="none" />
-				</g>
+    <header class="hero min-h-[80vh] bg-[linear-gradient(rgba(15,23,42,0.6),rgba(15,23,42,0.8)),url('../imagenes/terian.jpg')] bg-cover bg-center bg-no-repeat">
+        <div class="hero-content text-center w-full max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4 animate-on-scroll">Formación Therian <br>que <span class="text-blue-400" id="typed-text"></span></h1>
+            
+            <div class="flex justify-center gap-4 animate-on-scroll">
+            </div>
+        </div>
+    </header>
 
-				<!-- Cabeza -->
-				<g class="face">
-					<!-- Forma de la cabeza -->
-					<rect x="45" y="50" width="110" height="95" rx="35" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
-					<!-- Hocico -->
-					<ellipse cx="100" cy="110" rx="30" ry="25" fill="#f4d1a6" stroke="#8a5a2b" stroke-width="2.5"/>
-					<!-- Nariz -->
-					<polygon points="90,100 110,100 100,115" fill="#3E2723"/>
+    <main class="services-section" id="servicios">
+        <div class="section-header">
+            <h2>Nuestros Programas</h2>
+            <p>Descubre el camino hacia una integración perfecta de tus instintos.</p>
+        </div>
 
-					<!-- Ojos -->
-					<g class="eyeL">
-						<circle cx="75" cy="75" r="10" fill="#ffffff" stroke="#8a5a2b" stroke-width="2"/>
-						<circle class="pupilL" cx="75" cy="75" r="5" fill="#3E2723"/>
-						<circle cx="72" cy="72" r="2" fill="#ffffff"/>
-					</g>
-					<g class="eyeR">
-						<circle cx="125" cy="75" r="10" fill="#ffffff" stroke="#8a5a2b" stroke-width="2"/>
-						<circle class="pupilR" cx="125" cy="75" r="5" fill="#3E2723"/>
-						<circle cx="122" cy="72" r="2" fill="#ffffff"/>
-					</g>
+        <div class="grid-services">
+            
+            <div class="card">
+                <div class="icon-wrapper">🐕</div>
+                <h3>Obediencia Básica</h3>
+                <p>Comandos fundamentales para una convivencia sana, respetando siempre tu ritmo y comunicación instintiva.</p>
+                <a href="obediencia.html" class="hover:text-indigo-400 transition">Saber más →</a>
+            </div>
 
-					<!-- Boca/Indicador -->
-					<g class="mouth">
-						<path class="mouthBG" d="M100 115 L100 125 M90 123 Q100 128 110 123" fill="none" stroke="#3E2723" stroke-width="2.5" stroke-linecap="round"/>
-						<!-- sonrisas dinámicas al escribir -->
-						<path class="mouthMediumBG" d="M90 123 Q100 132 110 123 L105 130 Q100 132 95 130 Z" fill="#e74c3c" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round" style="display:none;"/>
-						<path class="mouthLargeBG" d="M85 120 Q100 140 115 120 L110 135 Q100 145 90 135 Z" fill="#e74c3c" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round" style="display:none;"/>
-					</g>
-				</g>
+            
+            <div class="card">
+                <div class="icon-wrapper">🎾</div>
+                <h3>Socialización</h3>
+                <p>Ayudamos a que tu naturaleza interactúe armoniosamente con otros therians y entornos sociales de manera segura.</p>
+                <a href="social.html" class="hover:text-indigo-400 transition">Saber más →</a>
+            </div>
 
-				<!-- Pelo / Orejas animated -->
-				<g class="hair">
-					<!-- Oreja Izquierda -->
-					<path d="M50 65 Q25 45 30 95 Q40 100 50 85 Z" fill="#b07a41" stroke="#8a5a2b" stroke-width="2.5"/>
-					<!-- Oreja Derecha -->
-					<path d="M150 65 Q175 45 170 95 Q160 100 150 85 Z" fill="#b07a41" stroke="#8a5a2b" stroke-width="2.5"/>
-				</g>
+            
+            <div class="card">
+                <div class="icon-wrapper">🏆</div>
+                <h3>Entrenamiento Avanzado</h3>
+                <p>Trucos, agilidad y comportamiento especializado para aquellos que buscan perfeccionar su expresión animal.</p>
+                <a href="avanzado.html" class="hover:text-indigo-400 transition">Saber más →</a>
+            </div>
+        </div>
+    </main>
 
-				<!-- Brazos / Patas -->
-				<g class="arms">
-					<g class="armL">
-						<!-- Pata izquierda -->
-						<rect x="18" y="100" width="30" height="120" rx="12" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
-						<circle cx="33" cy="100" r="15" fill="#f4d1a6" stroke="#8a5a2b" stroke-width="2.5"/>
-						<!-- Dedos (garras) -->
-						<line x1="26" y1="92" x2="26" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
-						<line x1="33" y1="90" x2="33" y2="98" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
-						<line x1="40" y1="92" x2="40" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
-					</g>
-					<g class="armR">
-						<!-- Pata derecha -->
-						<rect x="152" y="100" width="30" height="120" rx="12" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
-						<circle cx="167" cy="100" r="15" fill="#f4d1a6" stroke="#8a5a2b" stroke-width="2.5"/>
-						<!-- Dedos (garras) -->
-						<line x1="160" y1="92" x2="160" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
-						<line x1="167" y1="90" x2="167" y2="98" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
-						<line x1="174" y1="92" x2="174" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
-					</g>
-				</g>
-			</svg>
-		</div>
-	</div>
-	
-	<div class="inputGroup inputGroup1">
-		<label class="texto-videojuego" for="name">Nombre Dueño</label>
-		<input type="text" id="name" name="name" class="name" maxlength="256"/>
-		<span class="indicator"></span>
-	</div>
-	<div class="inputGroup inputGroup1">
-		<label class="texto-videojuego" for="Apellido">Nombre Therian</label>
-		<input type="text" id="Apellido" name="apellido" class="Apellido" maxlength="256"/>
-		<span class="indicator"></span>
-	</div>
-	<div class="inputGroup inputGroup1">
-		<label class="texto-videojuego"for="email">Raza</label>
-		<input type="text" id="email" name="email" class="email" maxlength="256"/>
-		<span class="indicator"></span>
-	</div>
-	<div class="inputGroup inputGroup2">
-		<label class="texto-videojuego"for="password">Password</label>
-		<input type="password" id="password" name="password" class="password" />
-	</div>
-	<div class="inputGroup inputGroup1">
-		<label class="texto-videojuego"for="fecha_nacimiento">Fecha de Nacimiento</label>
-		<input type="date" id="fecha_nacimiento" name="fecha_nacimiento" class="fecha_nacimiento" maxlength="256"/>
-		<span class="indicator"></span>
-	</div>
-	<div class="inputGroup inputGroup3">
-		<button id="login">Registrar</button>
-	</div>	
-</form>
-    
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/plugins/MorphSVGPlugin.min.js"></script>
-	<script src="../script/index.js"></script>
+    <footer>
+        <p>&copy; 2026 PetTraining Profesional. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="../script/escribir.js"></script>
 </body>
 </html>
