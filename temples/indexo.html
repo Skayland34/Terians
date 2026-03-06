@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos de Formación para Mascotas</title>
+    <link rel="stylesheet" href="../styles/stylees.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <div class="night"></div>
+    <nav class="navbar">
+        <div class="logo"><a href="indexo.html">PetTraining</a></div>
+        <ul class="nav-links">
+            <li><a href="indexo.html">Inicio</a></li>
+            <li class="relative group">
+                <a href="servicios.html">Servicios</a>
+                <div class="absolute left-0 top-full pt-2 hidden group-hover:block z-[1001]">
+                    <div class="bg-slate-800/95 backdrop-blur-lg border border-white/10 rounded-xl shadow-2xl py-2 min-w-[220px] overflow-hidden">
+                        <a href="obediencia.html" class="text p-4 px-4 py-2 text-sm hover:text-slate-100 transition-colors">🐕 Entrenamiento</a>
+                        <a href="estetica.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🦴Cuidado & Estética</a>
+                        <a href="nutricion.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🥩Nutrición</a>
+                        <a href="social.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🌲Socialización</a>
+                        <a href="despertar.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🧘Despertar</a>
+                        <a href="avanzado.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">🛡️Protección</a>
+                    </div>
+                </div>
+            </li>
+            <li><a href="index.html">Contacto</a></li>
+            <li><a href="login.html" class="block px-4 py-2 text-sm hover:text-slate-100 transition-colors">Login</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero min-h-[80vh] bg-[linear-gradient(rgba(15,23,42,0.6),rgba(15,23,42,0.8)),url('../imagenes/terian.jpg')] bg-cover bg-center bg-no-repeat">
+        <div class="hero-content text-center w-full max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4 animate-on-scroll">Formación Therian <br>que <span class="text-blue-400" id="typed-text"></span></h1>
+            
+            <div class="flex justify-center gap-4 animate-on-scroll">
+            </div>
+        </div>
+    </header>
+
+    <main class="services-section" id="servicios">
+        <div class="section-header">
+            <h2>Nuestros Programas</h2>
+            <p>Descubre el camino hacia una integración perfecta de tus instintos.</p>
+        </div>
+
+        <div class="grid-services">
+            
+            <div class="card">
+                <div class="icon-wrapper">🐕</div>
+                <h3>Obediencia Básica</h3>
+                <p>Comandos fundamentales para una convivencia sana, respetando siempre tu ritmo y comunicación instintiva.</p>
+                <a href="obediencia.html" class="hover:text-indigo-400 transition">Saber más →</a>
+            </div>
+
+            
+            <div class="card">
+                <div class="icon-wrapper">🎾</div>
+                <h3>Socialización</h3>
+                <p>Ayudamos a que tu naturaleza interactúe armoniosamente con otros therians y entornos sociales de manera segura.</p>
+                <a href="social.html" class="hover:text-indigo-400 transition">Saber más →</a>
+            </div>
+
+            
+            <div class="card">
+                <div class="icon-wrapper">🏆</div>
+                <h3>Entrenamiento Avanzado</h3>
+                <p>Trucos, agilidad y comportamiento especializado para aquellos que buscan perfeccionar su expresión animal.</p>
+                <a href="avanzado.html" class="hover:text-indigo-400 transition">Saber más →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PetTraining Profesional. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="../script/escribir.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../styles/style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+	
+	<video id="bg-video" autoplay muted loop playsinline>
+		<source src="../imagenes/fondo6.mp4" type="video/mp4">
+	</video>
+	<div class="video-overlay"></div>
+
+    <form action="../php/listoo.php" method="POST">
+	<div class="svgContainer">
+		<div>
+			<svg class="mySVG" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+				<circle cx="100" cy="100" r="100" fill="rgba(240, 251, 255, 0.15)"/>
+				
+				<!-- Cuerpo -->
+				<g class="body">
+					<!-- Torso del perrito -->
+					<rect x="55" y="140" width="90" height="60" rx="20" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
+					<rect x="75" y="145" width="50" height="55" rx="10" fill="#f4d1a6" stroke="none" />
+				</g>
+
+				<!-- Cabeza -->
+				<g class="face">
+					<!-- Forma de la cabeza -->
+					<rect x="45" y="50" width="110" height="95" rx="35" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
+					<!-- Hocico -->
+					<ellipse cx="100" cy="110" rx="30" ry="25" fill="#f4d1a6" stroke="#8a5a2b" stroke-width="2.5"/>
+					<!-- Nariz -->
+					<polygon points="90,100 110,100 100,115" fill="#3E2723"/>
+
+					<!-- Ojos -->
+					<g class="eyeL">
+						<circle cx="75" cy="75" r="10" fill="#ffffff" stroke="#8a5a2b" stroke-width="2"/>
+						<circle class="pupilL" cx="75" cy="75" r="5" fill="#3E2723"/>
+						<circle cx="72" cy="72" r="2" fill="#ffffff"/>
+					</g>
+					<g class="eyeR">
+						<circle cx="125" cy="75" r="10" fill="#ffffff" stroke="#8a5a2b" stroke-width="2"/>
+						<circle class="pupilR" cx="125" cy="75" r="5" fill="#3E2723"/>
+						<circle cx="122" cy="72" r="2" fill="#ffffff"/>
+					</g>
+
+					<!-- Boca/Indicador -->
+					<g class="mouth">
+						<path class="mouthBG" d="M100 115 L100 125 M90 123 Q100 128 110 123" fill="none" stroke="#3E2723" stroke-width="2.5" stroke-linecap="round"/>
+						<!-- sonrisas dinámicas al escribir -->
+						<path class="mouthMediumBG" d="M90 123 Q100 132 110 123 L105 130 Q100 132 95 130 Z" fill="#e74c3c" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round" style="display:none;"/>
+						<path class="mouthLargeBG" d="M85 120 Q100 140 115 120 L110 135 Q100 145 90 135 Z" fill="#e74c3c" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round" style="display:none;"/>
+					</g>
+				</g>
+
+				<!-- Pelo / Orejas animated -->
+				<g class="hair">
+					<!-- Oreja Izquierda -->
+					<path d="M50 65 Q25 45 30 95 Q40 100 50 85 Z" fill="#b07a41" stroke="#8a5a2b" stroke-width="2.5"/>
+					<!-- Oreja Derecha -->
+					<path d="M150 65 Q175 45 170 95 Q160 100 150 85 Z" fill="#b07a41" stroke="#8a5a2b" stroke-width="2.5"/>
+				</g>
+
+				<!-- Brazos / Patas -->
+				<g class="arms">
+					<g class="armL">
+						<!-- Pata izquierda -->
+						<rect x="18" y="100" width="30" height="120" rx="12" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
+						<circle cx="33" cy="100" r="15" fill="#f4d1a6" stroke="#8a5a2b" stroke-width="2.5"/>
+						<!-- Dedos (garras) -->
+						<line x1="26" y1="92" x2="26" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
+						<line x1="33" y1="90" x2="33" y2="98" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
+						<line x1="40" y1="92" x2="40" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
+					</g>
+					<g class="armR">
+						<!-- Pata derecha -->
+						<rect x="152" y="100" width="30" height="120" rx="12" fill="#d9a05b" stroke="#8a5a2b" stroke-width="2.5"/>
+						<circle cx="167" cy="100" r="15" fill="#f4d1a6" stroke="#8a5a2b" stroke-width="2.5"/>
+						<!-- Dedos (garras) -->
+						<line x1="160" y1="92" x2="160" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
+						<line x1="167" y1="90" x2="167" y2="98" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
+						<line x1="174" y1="92" x2="174" y2="100" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round"/>
+					</g>
+				</g>
+			</svg>
+		</div>
+	</div>
+	
+	<div class="inputGroup inputGroup1">
+		<label class="texto-videojuego" for="name">Nombre Dueño</label>
+		<input type="text" id="name" name="name" class="name" maxlength="256"/>
+		<span class="indicator"></span>
+	</div>
+	<div class="inputGroup inputGroup1">
+		<label class="texto-videojuego" for="Apellido">Nombre Therian</label>
+		<input type="text" id="Apellido" name="apellido" class="Apellido" maxlength="256"/>
+		<span class="indicator"></span>
+	</div>
+	<div class="inputGroup inputGroup1">
+		<label class="texto-videojuego"for="email">Raza</label>
+		<input type="text" id="email" name="email" class="email" maxlength="256"/>
+		<span class="indicator"></span>
+	</div>
+	<div class="inputGroup inputGroup2">
+		<label class="texto-videojuego"for="password">Password</label>
+		<input type="password" id="password" name="password" class="password" />
+	</div>
+	<div class="inputGroup inputGroup1">
+		<label class="texto-videojuego"for="fecha_nacimiento">Fecha de Nacimiento</label>
+		<input type="date" id="fecha_nacimiento" name="fecha_nacimiento" class="fecha_nacimiento" maxlength="256"/>
+		<span class="indicator"></span>
+	</div>
+	<div class="inputGroup inputGroup3">
+		<button id="login">Registrar</button>
+	</div>	
+</form>
+    
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/plugins/MorphSVGPlugin.min.js"></script>
+	<script src="../script/index.js"></script>
+</body>
+</html>
