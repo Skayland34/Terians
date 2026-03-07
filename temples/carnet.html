@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="../styles/stylees.css">
+
+</head>
+<body class="bg-gray-200 min-h-screen flex items-center justify-center p-4">
+    
+    <div class="bg-white rounded-xl shadow-2xl flex flex-col md:flex-row max-w-4xl w-full overflow-hidden border border-gray-300">
+        
+        
+        <div class="md:w-2/3 p-8 flex flex-col justify-center relative">
+            
+            <div class="mb-6 border-b-2 border-orange-600 pb-3 flex justify-between items-center">
+                <div>
+                    <h1 class="text-3xl font-extrabold text-gray-800 uppercase tracking-wider">Carnet Therian</h1>
+                    <p class="text-xs text-gray-800 font-bold tracking-widest mt-1">IDENTIFICACIÓN OFICIAL</p>
+                </div>
+                
+                
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
+                <div class="flex flex-col">
+                    <label for="nombre" class="text-xs font-bold text-gray-500 uppercase mb-1">Nombre</label>
+                    <label class="border-b-2 border-gray-300 focus:border-blue-500 outline-none pb-1 text-gray-800 font-medium text-sm transition-colors" type="text" id="nombre" placeholder="Ingresa el nombre">Jose</label>
+                </div>
+                
+                <div class="flex flex-col">
+                    <label for="apellido" class="text-xs font-bold text-gray-500 uppercase mb-1">Apellido</label>
+                    <label class="border-b-2 border-gray-300 focus:border-blue-500 outline-none pb-1 text-gray-800 font-medium text-sm transition-colors" type="text" id="apellido" placeholder="Ingresa el apellido">Santander</label>
+                </div>
+                
+                <div class="flex flex-col">
+                    <label for="raza" class="text-xs font-bold text-gray-500 uppercase mb-1">Raza</label>
+                    <label class="border-b-2 border-gray-300 focus:border-blue-500 outline-none pb-1 text-gray-800 font-medium text-sm transition-colors" type="text" id="raza" placeholder="Ej: Lobo, Zorro...">Perro</label>
+                </div>
+                
+                <div class="flex flex-col">
+                    <label for="fecha_nacimiento" class="text-xs font-bold text-gray-500 uppercase mb-1">Fecha de Nacimiento</label>
+                    <label class="border-b-2 border-gray-300 focus:border-blue-500 outline-none pb-1 text-gray-800 font-medium text-sm transition-colors" type="date" id="fecha_nacimiento">21/9/1995</label>
+                </div>
+                
+                <div class="flex flex-col md:col-span-2">
+                    <label for="correo_electronico" class="text-xs font-bold text-gray-500 uppercase mb-1">Correo Dueño</label>
+                    <label class="border-b-2 border-gray-300 focus:border-blue-500 outline-none pb-1 text-gray-800 font-medium text-sm transition-colors" type="email" id="correo_electronico" placeholder="correo@ejemplo.com">elperrodejose@gmail.com</label>
+                </div>
+            </div>
+            
+            
+            
+        </div>
+
+        
+        <div class="md:w-1/3 bg-gray-100 relative min-h-[300px] border-l-4 border-orange-600">
+            
+            <img src="../imagenes/jose.png" alt="Foto Carnet" class="object-cover w-full h-full absolute inset-0"> 
+            
+            
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent p-6 flex flex-col items-center justify-end h-full">
+                <div class="bg-white/90 backdrop-blur-sm px-4 py-1.5 text-xs font-bold tracking-widest text-blue-800 rounded-full shadow-lg border border-white/50 mb-2">
+                    VERIFICADO
+                </div>
+                <div class="w-full text-center">
+                    <div class="text-white text-[10px] tracking-[0.2em] font-medium opacity-80 uppercase">ID: TH-849201</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
