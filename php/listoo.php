@@ -27,6 +27,7 @@
             $telefono = $_POST["email"];
             $password = $_POST["password"];
             $fecha_nacimiento = $_POST["fecha_nacimiento"];
+            $observacion = $_POST["observacion"];
             
             
             echo "<div class='overflow-hidden border border-gray-200 rounded-lg'>";
@@ -45,7 +46,7 @@
                 "Raza" => $telefono,
                 "Password" => str_repeat("*", strlen($password)),
                 "Fecha de Nacimiento" => $fecha_nacimiento,
-                
+                "Observacion" => $observacion,
             ];
 
             foreach($datos as $label => $val) {
@@ -62,7 +63,7 @@
         ?>
 
         <div style="text-align: center; margin-top: 40px;">
-            <a href="indexo.html" class="btn-main">Volver al inicio</a>
+            <a href="../temples/index.html" class="btn-main">Volver al inicio</a>
         </div>
     </div>
 
